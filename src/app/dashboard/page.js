@@ -142,7 +142,7 @@ export default function Dashboard() {
     setCurrentChat(prev => [...prev, userMessage]);
 
     try {
-      const res = await fetch("https://umarani18-assistiq.hf.space/query", {
+      const res = await fetch("https://umarani18-assistiq.hf.space/signup", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
